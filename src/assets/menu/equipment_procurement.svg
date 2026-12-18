@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="21px" height="20px" viewBox="0 0 21 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>编组 35</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-35" transform="translate(0.744104, 0.000000)">
+            <!-- <rect id="矩形" x="0" y="0" width="20" height="20" rx="8"></rect> -->
+            <path d="M6.30519643,17.1160596 L3,17.1160596 C2.44771525,17.1160596 2,16.6683443 2,16.1160596 L2,2.84780907 C2,2.29552432 2.44771525,1.84780907 3,1.84780907 L13.7872416,1.84780907 C14.3395264,1.84780907 14.7872416,2.29552432 14.7872416,2.84780907 L14.7872416,5.06802657 L14.7872416,5.06802657" id="路径-41" stroke="#000000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <line x1="4.84138793" y1="5.40183796" x2="12.1443305" y2="5.40183796" id="路径-42" stroke="#000000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></line>
+            <line x1="4.67984896" y1="8.89370741" x2="6.58269041" y2="8.89370741" id="路径-43" stroke="#000000" stroke-width="1.2" stroke-linecap="round"></line>
+            <rect id="矩形" stroke="#000000" stroke-width="1.2" x="7.85589553" y="7.6" width="9.8" height="9.8" rx="4.9"></rect>
+            <polyline id="路径-44" stroke="#000000" stroke-width="1.2" stroke-linecap="round" points="12.7558955 9.08775631 12.7558955 12.5 15.3007413 14.576207"></polyline>
+        </g>
+    </g>
+</svg>

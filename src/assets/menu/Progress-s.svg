@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>编组 3</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="资产列表-资产列表" transform="translate(-29.000000, -743.000000)" stroke="#BF0C08" stroke-width="1.3">
+            <g id="编组-3" transform="translate(29.000000, 743.000000)">
+                <g id="编组-19" transform="translate(2.000000, 2.075863)">
+                    <line x1="0" y1="16.2931947" x2="16" y2="16.2931947" id="路径-37"></line>
+                    <polyline id="路径-38" points="1.13467311 16.2931947 1.13467311 -5.47879152e-16 9.97070972 0 9.97070972 16.2931947"></polyline>
+                    <polyline id="路径-39" points="9.97070972 3.52117616 15.0283283 3.52117616 15.0283283 16.2931947"></polyline>
+                    <line x1="3.22557425" y1="3.52117616" x2="7.63294986" y2="3.52117616" id="路径-40"></line>
+                    <line x1="3.22557425" y1="7.52117616" x2="7.63294986" y2="7.52117616" id="路径-40备份"></line>
+                    <line x1="3.22557425" y1="11.5211762" x2="7.63294986" y2="11.5211762" id="路径-40备份-2"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

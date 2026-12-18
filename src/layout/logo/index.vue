@@ -1,0 +1,106 @@
+<template>
+	<div class="layout-logo" v-if="setShowLogo" @click="onThemeConfigChange">
+		<!-- <img :src="logoMini" class="layout-logo-medium-img" /> -->
+		<!-- themeConfig.globalTitle -->
+		<span v-if="title === 'AMS'">{{ '设备管理系统' }}</span>
+		<span v-else>{{ '营销管理系统' }}</span>
+		<!-- {{ title }} -->
+	</div>
+	<div class="layout-logo-size" v-else @click="onThemeConfigChange">
+			
+		<!-- {{}} -->
+		<img v-if="title === 'AMS'" :src="sheBeiLogo" class="layout-logo-size-img" />
+		<img v-else :src="xingXiaoKogo" class="layout-logo-size-img" />
+	</div>
+</template>
+
+<script setup lang="ts" name="layoutLogo">
+import { computed } from 'vue';
+import { storeToRefs } from 'pinia';
+import { useThemeConfig } from '/@/stores/themeConfig';
+import logoMini from '/@/assets/logo.svg';
+import xingXiaoKogo from '/@/assets/xingxiao-logo.svg';
+import sheBeiLogo from '/@/assets/shebei-logo.svg';
+const props = defineProps({
+	navigation: {
+		type: String,
+		
+	},
+});
+const title = ref()
+// 定义变量内容
+const storesThemeConfig = useThemeConfig();
+const { themeConfig } = storeToRefs(storesThemeConfig);
+
+// 设置 logo 的显示。classic 经典布局默认显示 logo
+const setShowLogo = computed(() => {
+	let { isCollapse, layout } = themeConfig.value;
+	return !isCollapse || layout === 'classic' || document.body.clientWidth < 1000;
+});
+// logo 点击实现菜单展开/收起
+const onThemeConfigChange = () => {
+	if (themeConfig.value.layout === 'transverse') return false;
+	themeConfig.value.isCollapse = !themeConfig.value.isCollapse;
+};
+watch(()=>props.navigation,(newValue,oldValue)=>{
+    title.value = newValue
+	// console.log('workOrder变化了ddd',newValue,oldValue)
+},{immediate:true,deep:true})
+</script>
+
+<style scoped lang="scss">
+.layout-logo {
+	// width: 260px;
+	height: 84px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-shadow: rgb(0 21 41 / 2%) 0px 1px 4px;
+	color: var(--el-color-primary);
+	font-size: 16px;
+	cursor: pointer;
+	animation: logoAnimation 0.3s ease-in-out;
+	.layout-logo-medium-img {
+		width: 55px;
+		// height: 50px;
+	}
+	span {
+		font-size: 24px;
+		white-space: nowrap;
+		display: inline-block;
+		color: #333333 !important;
+		font-weight: 600;
+	}
+	&:hover {
+		span {
+			color: var(--color-primary-light-2);
+		}
+	}
+	&-medium-img {
+		width: 20px;
+		margin-right: 5px;
+	}
+}
+.layout-logo-size {
+	width: 100%;
+	height: 84px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-shadow: rgb(0 21 41 / 2%) 0px 1px 4px;
+	// color: var(--el-color-primary);
+	font-size: 16px;
+	cursor: pointer;
+	animation: logoAnimation 0.3s ease-in-out;
+	&-img {
+		width: 45px;
+		// height: 50px;
+		margin: auto;
+	}
+	&:hover {
+		img {
+			animation: logoAnimation 0.3s ease-in-out;
+		}
+	}
+}
+</style>

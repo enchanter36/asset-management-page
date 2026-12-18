@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>划拨管理备份</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="画板" transform="translate(-81.000000, -357.000000)" stroke="#BE0703">
+            <g id="划拨管理备份" transform="translate(81.000000, 357.000000)">
+                <g id="编组-2备份" transform="translate(3.549517, 3.362586)">
+                    <polygon id="路径-3" points="0 4.80622885 0 14.1412424 12.7454509 14.1412424 12.7454509 4.80622885 9.6176563 6.63741435 3.39817763 6.63741435"></polygon>
+                    <line x1="2.43564118" y1="10.7074388" x2="10.0951356" y2="10.7074388" id="路径-5"></line>
+                    <polygon id="路径-4" points="0 2.77066297 3.45001258 4.46401948 9.46214014 4.46401948 12.7454509 2.77066297 12.7454509 2.4696923e-12 2.07177903e-13 3.13484735e-12"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

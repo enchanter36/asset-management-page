@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>缺品</title>
+    <defs>
+        <polygon id="path-1" points="0 0 44 0 44 44 0 44"></polygon>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="设备详情-锁机申请" transform="translate(-1429.000000, -188.000000)">
+            <g id="缺品" transform="translate(1429.000000, 188.000000)">
+                <rect id="矩形" x="0" y="0" width="48" height="48" rx="8"></rect>
+                <g id="盒子备份" transform="translate(2.000000, 2.000000)">
+                    <mask id="mask-2" fill="white">
+                        <use xlink:href="#path-1"></use>
+                    </mask>
+                    <g id="蒙版"></g>
+                    <image mask="url(#mask-2)" x="-4.4" y="-4.4" width="52.8" height="52.8" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAJKADAAQAAAABAAAAJAAAAAAqDuP8AAABoUlEQVRYCe1WwUrDQBCdWSP2rpciRU9Nr5496D/oRUGwiRXBb6iN4BfoqbRpcvQTPAjGv2i86UHx6jnuOAELhWSzS1t7cffSZt6beY+XCSyAPTaB+RJAk/awFZ1KKbdNuEqOEEln3E6U+C+gNTR0I49JoW6QGS43/dR/r+JWGhq68S4CPfKAmiR5XTVIhwkUPRb7equ/rgdJkKn4jgroN/sbiHAHBDVAGHRSP1BxTeojN2oQgNf42Lpn/qGqR6gAB1ZvgWiH8Qd/3D5X8UzrXtr2ATFP+2DUipVplxoK3ajLzUfcPM5o7cRUVMfDTB4D4AsRXYXN+LKMX9ihQSsKBEEPgPg945B357OscfYa1nmfPJ7vEFD3LPVupmcVd0hK9pEHhzl2wc3T/AX9523iw0kV9AuFiSJHl3yTfJ48L/J3BcUeW9ovm6k0lJM7L/N9WWWCeY2/uCcV9hfvQ6VlVLeGdDHZhGxCugR0uN0hm5AuAR1ud8gmpEtAh1feh6ruLbrBs+JKQ6ob3axCpn0FQ44QcZbfq5dwcq0lyFiJf5bADyB9Zs9i/wA3AAAAAElFTkSuQmCC"></image>
+                </g>
+                <g id="品" transform="translate(16.000000, 20.000000)" fill="#9D279F" fill-rule="nonzero">
+                    <path d="M2.6334,0 L2.6334,6.4746 L13.5432,6.4746 L13.5432,0 L2.6334,0 Z M12.1176,5.1282 L4.059,5.1282 L4.059,1.3464 L12.1176,1.3464 L12.1176,5.1282 Z M6.9696,8.4348 L0,8.4348 L0,17.028 L1.4058,17.028 L1.4058,16.0182 L5.5836,16.0182 L5.5836,17.028 L6.9696,17.028 L6.9696,8.4348 Z M1.4058,14.6718 L1.4058,9.801 L5.5836,9.801 L5.5836,14.6718 L1.4058,14.6718 Z M16.1766,8.4348 L9.009,8.4348 L9.009,17.028 L10.4148,17.028 L10.4148,16.0182 L14.751,16.0182 L14.751,17.028 L16.1766,17.028 L16.1766,8.4348 Z M10.4148,14.6718 L10.4148,9.801 L14.751,9.801 L14.751,14.6718 L10.4148,14.6718 Z" id="形状"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,47 @@
+export default class StockBo{
+    //战区id
+    regionId:number|null=null;
+    //大区id
+    partitionId:number|null=null;
+    //营业部id
+    deptId:number|null=null;
+    //E站类型
+    warehouseType:string|null=null;
+    //E站归属
+    belongTo:string|null=null;
+    //设备属性(0--》全新机;1--》次新机)
+    deviceType:number|null=null;
+    //品牌
+    brand:string|null=null;
+    //设备规格
+    devSpecification:string|null=null;
+    //是否锁机(0--》解锁;1--》锁机)
+    isLock:number|null=null;
+    //是否逾期(0--》否;1--》是)
+    hasOverdue:number|null=null;
+    //是否呆滞(0--》否;1--》是)
+    hasIdle:number|null=null;
+    //成本中心
+    costCompanyName:string|null=null;
+    //入库时间范围开始
+    inStockTimeBegin:string|null=null;
+    //入库时间范围结束
+    inStockTimeEnd:string|null=null;
+    //E站编号
+    warehouseCode:string|null=null;
+    //E站名称
+    warehouseName:string|null=null;
+    //服务商名称
+    wmName:string|null=null;
+    //服务商电话
+    wmMobile:string|null=null;
+    //营业部E站编号
+    virtuallyCode:string|null=null;
+    //营业部E站名称
+    virtuallyName:string|null=null;
+    //设备条码
+    assetCode:string|null=null;
+
+    pageNum:number=1;
+    pageSize:number=20;
+}

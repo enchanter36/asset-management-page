@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="21px" height="21px" viewBox="0 0 21 21" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>编组 26</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round">
+        <g id="冰箱厂商-采购订单" transform="translate(-30.000000, -529.000000)" stroke="#BE0703" stroke-width="1.2">
+            <g id="编组-26" transform="translate(30.529814, 529.240000)">
+                <line x1="2.52468263" y1="16.3704529" x2="18.1698355" y2="16.3704529" id="路径-61"></line>
+                <polyline id="路径-62" stroke-linejoin="round" points="4.50266555 16.3704529 4.50266555 3.13827196 11.6923407 3.13827196 11.6923407 16.3704529"></polyline>
+                <polyline id="路径-63" stroke-linejoin="round" points="11.6923407 6.39289417 16.3287372 6.39289417 16.3287372 16.3704529"></polyline>
+                <line x1="6.64966296" y1="6.74366104" x2="9.82937887" y2="6.74366104" id="路径-64"></line>
+                <line x1="6.64966296" y1="9.74366104" x2="9.82937887" y2="9.74366104" id="路径-64备份"></line>
+                <line x1="12.0159977" y1="9.76" x2="14.649663" y2="9.74366104" id="路径-64备份-3"></line>
+                <line x1="6.64966296" y1="12.743661" x2="9.82937887" y2="12.743661" id="路径-64备份-2"></line>
+                <line x1="12.0159977" y1="12.743661" x2="14.649663" y2="12.743661" id="路径-64备份-4"></line>
+            </g>
+        </g>
+    </g>
+</svg>

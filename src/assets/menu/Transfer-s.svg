@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>调拨划拨备份</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="画板" transform="translate(-80.000000, -76.000000)" stroke="#BE0703">
+            <g id="调拨划拨备份" transform="translate(80.000000, 76.000000)">
+                <polygon id="路径" points="4.18686049 1.92769899 4.18686049 18.214263 17.1811604 18.214263 17.1811604 6.37900967 12.7298497 1.92769899"></polygon>
+                <polyline id="路径-2" points="12.3624023 1.92769899 12.3624023 6.4584303 16.9354221 6.4584303"></polyline>
+                <polyline id="路径-11" stroke-linecap="round" points="9.70366324 8.76813428 7.8047045 10 13.3833614 10"></polyline>
+                <polyline id="路径-11备份" stroke-linecap="round" transform="translate(10.594033, 12.384067) scale(-1, -1) translate(-10.594033, -12.384067) " points="9.70366324 11.7681343 7.8047045 13 13.3833614 13"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>

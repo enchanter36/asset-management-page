@@ -1,0 +1,86 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  annotations:
+    description: 资产管理应用前端页面
+  name: asset-management-page
+  namespace: default
+spec:
+  selector:
+    matchLabels:
+      app: asset-management-page
+  template:
+    metadata:
+      labels:
+        app: asset-management-page
+    spec:
+      containers:
+        - image: >-
+            swr.cn-north-4.myhuaweicloud.com/jmlfood-ams/asset-management-page:${RELEASE_VERSION}
+          name: container-0
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 256Mi
+          livenessProbe:
+            httpGet:
+              path: /asset-page/
+              port: 80
+              scheme: HTTP
+            initialDelaySeconds: 10
+            timeoutSeconds: 2
+            periodSeconds: 2
+            successThreshold: 1
+            failureThreshold: 3
+          readinessProbe:
+            httpGet:
+              path: /asset-page/
+              port: 80
+              scheme: HTTP
+            initialDelaySeconds: 10
+            timeoutSeconds: 2
+            periodSeconds: 2
+            successThreshold: 1
+            failureThreshold: 3
+          env:
+            - name: PAAS_APP_NAME
+              value: asset-management-page
+            - name: PAAS_NAMESPACE
+              value: default
+            - name: PAAS_PROJECT_ID
+              value: 0e09b8221480905f2faac01aa6aa7823
+          imagePullPolicy: Always
+      imagePullSecrets:
+        - name: default-secret
+  replicas: 2
+  minReadySeconds: 0
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 0
+      maxUnavailable: 1
+
+---
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: asset-management-page-node-port
+  labels:
+    app: asset-management-page
+  namespace: default
+spec:
+  selector:
+    app: asset-management-page
+  externalTrafficPolicy: Cluster
+  ports:
+    - name: cce-service-0
+      targetPort: 80
+      nodePort: 0
+      port: 80
+      protocol: TCP
+  type: NodePort
+  isSupportProtocolVersion: true

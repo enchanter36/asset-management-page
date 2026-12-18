@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="18px" height="18px" viewBox="0 0 18 18" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon_data_b</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round">
+        <g id="IOT-经营异常管理2备份-2" transform="translate(-90.000000, -327.000000)" stroke="#333333">
+            <g id="左侧" transform="translate(68.000000, 0.000000)">
+                <g id="编组-22备份-3" transform="translate(22.000000, 327.000000)">
+                    <g id="编组" transform="translate(2.000000, 3.000000)">
+                        <rect id="矩形" stroke-linejoin="round" x="0" y="0" width="14" height="10.5" rx="1.5"></rect>
+                        <line x1="2.1" y1="12.95" x2="11.9" y2="12.95" id="路径" stroke-linejoin="round"></line>
+                        <line x1="7" y1="3.13211339" x2="7" y2="7.596605" id="路径-5"></line>
+                        <line x1="10" y1="4.132113" x2="10" y2="7.596605" id="路径-5备份-2"></line>
+                        <line x1="4" y1="5.132113" x2="4" y2="7.596605" id="路径-5备份"></line>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

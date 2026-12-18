@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>编组 79</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-79" stroke="#BE0703">
+            <rect id="矩形" x="2.5" y="2.5" width="5" height="15" rx="1"></rect>
+            <rect id="矩形" x="2.5" y="6.5" width="5" height="1" rx="0.5"></rect>
+            <rect id="矩形" fill="#D8D8D8" x="17.5" y="2.5" width="1" height="15" rx="0.5"></rect>
+            <rect id="矩形备份-127" x="9.5" y="6.5" width="5" height="1" rx="0.5"></rect>
+            <rect id="矩形" x="4.5" y="4.5" width="1" height="1" rx="0.5"></rect>
+            <rect id="矩形备份-128" x="11.5" y="4.5" width="1" height="1" rx="0.5"></rect>
+            <rect id="矩形备份-126" x="9.5" y="2.5" width="5" height="15" rx="1"></rect>
+        </g>
+    </g>
+</svg>
